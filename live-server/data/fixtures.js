@@ -1,0 +1,32 @@
+module.exports = [
+  {
+    id: 1,
+    homeTeam: "Liverpool",
+    awayTeam: "Arsenal",
+    homeScore: 0,
+    awayScore: 0,
+    minute: 1,
+    status: "LIVE",
+    timeline: [],
+  },
+  {
+    id: 2,
+    homeTeam: "Chelsea",
+    awayTeam: "Manchester City",
+    homeScore: 0,
+    awayScore: 0,
+    minute: 1,
+    status: "LIVE",
+    timeline: [],
+  },
+  {
+    id: 3,
+    homeTeam: "Barcelona",
+    awayTeam: "Real Madrid",
+    homeScore: 0,
+    awayScore: 0,
+    minute: 1,
+    status: "LIVE",
+    timeline: [],
+  },
+];
