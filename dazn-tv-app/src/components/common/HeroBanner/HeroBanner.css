@@ -1,0 +1,130 @@
+﻿.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  min-height: 500px;
+  max-height: 900px;
+  background-size: cover;
+  background-position: center center;
+  display: flex;
+  align-items: center;
+  animation: fadeIn 0.6s ease;
+}
+
+.hero-banner__gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(5, 7, 10, 0.95) 0%,
+    rgba(5, 7, 10, 0.7) 40%,
+    rgba(5, 7, 10, 0.2) 70%,
+    transparent 100%
+  );
+  z-index: 1;
+}
+
+.hero-banner::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 150px;
+  background: linear-gradient(transparent, var(--background));
+  z-index: 1;
+}
+
+.hero-banner__content {
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+  padding: 0 var(--spacing-xl);
+  margin-left: clamp(20px, 5vw, 70px);
+  animation: fadeInUp 0.8s ease;
+}
+
+.hero-banner__live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  background: var(--live);
+  color: var(--text);
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: var(--spacing-xl);
+  animation: livePulse 2s infinite;
+}
+
+.hero-banner__live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.hero-banner__title {
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 900;
+  line-height: 1;
+  color: var(--text);
+  margin-bottom: var(--spacing-md);
+  letter-spacing: -1px;
+}
+
+.hero-banner__subtitle {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-md);
+}
+
+.hero-banner__description {
+  font-size: var(--font-size-base);
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: var(--spacing-2xl);
+  max-width: 480px;
+}
+
+.hero-banner__actions {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-banner {
+    height: 70vh;
+    min-height: 400px;
+  }
+
+  .hero-banner__content {
+    margin-left: 0;
+    max-width: 100%;
+  }
+
+  .hero-banner__title {
+    font-size: clamp(28px, 8vw, 42px);
+  }
+
+  .hero-banner__actions {
+    flex-direction: column;
+  }
+
+  .hero-banner__actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-banner {
+    height: 60vh;
+    min-height: 350px;
+  }
+}

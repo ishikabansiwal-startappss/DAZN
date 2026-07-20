@@ -1,0 +1,85 @@
+:root {
+  /* Brand Colors */
+  --primary: #e50914;
+  --primary-hover: #c40812;
+  --primary-light: #ff1a1a;
+
+  /* Background Colors */
+  --background: #0d1117;
+  --background-alt: #05070a;
+  --surface: #161b22;
+  --surface-hover: #1c2128;
+  --card: #1c2128;
+  --card-hover: #242b33;
+
+  /* Border Colors */
+  --border: #30363d;
+  --border-light: rgba(255, 255, 255, 0.08);
+
+  /* Text Colors */
+  --text: #ffffff;
+  --text-primary: #f7f9fb;
+  --text-secondary: #8b949e;
+  --text-muted: #6e7681;
+
+  /* Status Colors */
+  --live: #e50914;
+  --live-pulse: #ff0033;
+  --upcoming: #2563eb;
+  --finished: #4b5563;
+  --success: #34c759;
+  --warning: #ff9f0a;
+  --error: #ff453a;
+
+  /* Accent */
+  --accent-yellow: #f7ff1a;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 50%;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 48px;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 13px;
+  --font-size-base: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 36px;
+  --font-size-4xl: 48px;
+  --font-size-5xl: 60px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.6);
+
+  /* Z-Index */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-navbar: 1000;
+  --z-modal: 2000;
+  --z-tooltip: 3000;
+
+  /* Navbar */
+  --navbar-height: 72px;
+}

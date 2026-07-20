@@ -1,0 +1,9 @@
+.layout {
+  min-height: 100vh;
+  background: #0d1117;
+  color: white;
+}
+
+.layout-content {
+  padding-top: 72px;
+}
